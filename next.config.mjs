@@ -48,4 +48,14 @@ export default withMDX({
       },
     ]
   },
+  async headers() {
+    return [
+      {
+        source: '/:path*',
+        headers: [
+          { key: 'Vary', value: 'Accept, Accept-Encoding' },
+        ],
+      },
+    ]
+  },
 })

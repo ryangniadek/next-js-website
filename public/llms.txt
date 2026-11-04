@@ -1,0 +1,16 @@
+# Ryan Gniadek
+
+Ryan Gniadek is an Integrations Engineer at AirOps and a software engineer focused on computer systems, infrastructure, DevOps, and software engineering.
+
+## Primary pages
+
+- [Home](https://gniadek.net/): Ryan's biography and publications.
+- [Projects](https://gniadek.net/projects): Selected software, education, and research projects.
+- [Work experience](https://gniadek.net/experience): Ryan's professional experience.
+- [Contact](https://gniadek.net/contact): Ways to contact Ryan.
+
+## Identity
+
+- Canonical website: https://gniadek.net/
+- LinkedIn: https://linkedin.com/in/ryangniadek
+- GitHub: https://github.com/ryangniadek
