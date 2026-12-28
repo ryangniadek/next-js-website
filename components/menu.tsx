@@ -7,7 +7,6 @@ const links = [
   { href: "/projects", label: "Projects" },
   { href: "/experience", label: "Experience" },
   { href: "/contact", label: "Contact Me" },
-  { href: "/wedding", label: "Wedding" },
 ];
 
 export default function Menu() {

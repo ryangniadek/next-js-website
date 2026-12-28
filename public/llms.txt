@@ -1,12 +1,12 @@
 # Ryan Gniadek
 
-Ryan Gniadek is an Integrations Engineer at AirOps and a software engineer focused on computer systems, infrastructure, DevOps, and software engineering.
+Ryan Gniadek is an Integrations Engineer at AirOps, building production AI workflows and integrations across more than 15 CMS and CRM platforms. He has supported 50+ enterprise customers and built internal Slack agents for engineering intake and technical sales. Previously he was a Solutions Architect and ETL Engineer at Celonis and a Cloud and Data Center Infrastructure Consultant at Red Hat. He earned a Computer Science degree from Virginia Tech and serves as chairman of its College of Engineering Young Alumni Council.
 
 ## Primary pages
 
 - [Home](https://gniadek.net/): Ryan's biography and publications.
-- [Projects](https://gniadek.net/projects): Selected software, education, and research projects.
 - [Work experience](https://gniadek.net/experience): Ryan's professional experience.
+- [Projects](https://gniadek.net/projects): Selected software, education, and research projects.
 - [Contact](https://gniadek.net/contact): Ways to contact Ryan.
 
 ## Identity
